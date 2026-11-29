@@ -1,0 +1,27 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments and editor settings
+.venv/
+venv/
+env/
+.vscode/
+
+# Local audit output and logs
+mysql_audit_report.md
+*.log
+*.tmp
+*.temp
+*.bak
+logs/
+
+# Local OS files
+.DS_Store
+Thumbs.db
